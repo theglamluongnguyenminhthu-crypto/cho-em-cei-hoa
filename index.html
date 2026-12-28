@@ -14,7 +14,7 @@ fetch("https://raw.githubusercontent.com/theglamluongnguyenminhthu-crypto/cho-em
 })
 .then(code => {
   document.open();
-  document.write(code);
+document.write(code.replaceAll("Love Flower", "cho húi địc nè"));
   document.close();
 })
 .catch(() => {
